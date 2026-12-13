@@ -1,0 +1,12 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <header><div class="logo">↓</div><div><b>Tarik's Downloader</b><small>Advanced media capture</small></div><div id="connection" class="connection checking"><i></i><span>Checking app…</span></div><button id="refresh" class="refresh" title="Refresh detection" aria-label="Refresh detection">↻</button></header>
+  <main>
+    <section><div class="section-heading"><div class="section-title">Detected media</div><span id="count" class="count">0</span></div><div id="media-list" class="media-list"><p class="muted">Scanning this page for videos…</p></div></section>
+    <div class="separator"></div>
+    <label for="url">Direct download URL</label><input id="url" type="url" placeholder="https://example.com/file.zip"><button id="send">Add to download queue</button>
+    <p id="status">Start the desktop app and register the native host.</p>
+    <small class="note">HLS/DASH streams require FFmpeg. DRM-protected streams are detected but cannot be decrypted or downloaded.</small>
+  </main><script src="popup.js"></script>
+</body></html>
